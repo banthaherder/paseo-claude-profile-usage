@@ -1,0 +1,19 @@
+server/claude-usage-source/server/usage.ts
+  s_9b29b63c3de787::t_4f5952ac6aa3c8 71-73,504-523,625-626,630,633,639
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "7a60edf0064a4c7f7ecd3708b9fdf5986c9dba82",
+  "prompts": {},
+  "sessions": {
+    "s_9b29b63c3de787": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c6277087-51e0-40e0-aa3f-9807b8274935",
+        "model": "unknown"
+      },
+      "human_author": "banthaherder <25264303+banthaherder@users.noreply.github.com>"
+    }
+  }
+}
