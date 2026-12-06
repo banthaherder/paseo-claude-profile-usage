@@ -1,5 +1,13 @@
 # Claude profile usage for Paseo
 
+> [!WARNING]
+> **Deprecated.** Paseo 0.19 and later show a Claude usage card for each provider with its own `CLAUDE_CONFIG_DIR`. Use the built-in Usage cards and remove this plugin:
+>
+> 1. Run `paseo plugin remove claude-profile-usage`.
+> 2. In the Usage options, open the list of sources. Make sure that the built-in "Claude" card for each account is on.
+>
+> This repository is archived. It gets no more updates.
+
 A Paseo plugin that shows Claude plan usage in the Usage panel for each Claude provider configured with its own `CLAUDE_CONFIG_DIR`.
 
 ## Why
