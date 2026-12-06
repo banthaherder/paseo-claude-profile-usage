@@ -1,0 +1,25 @@
+package-lock.json
+  s_c550b3eeca1682::t_ea803617e28e75 10,12,29-31,36-37,43-45,54-55,67-69,79-81,265-267
+package.json
+  s_c550b3eeca1682::t_0e1e307a6710a1 18
+server/claude-usage-source/server/rate-limit.ts
+  s_c550b3eeca1682::t_90043b7b743db8 1-63
+server/claude-usage-source/server/usage.ts
+  s_c550b3eeca1682::t_4e241c84419e28 3-8,19,85-96,102-103,110-117,120,125-132,419-421,435-442,446,450-455,457-460,468-471,491-509,512-513,521,530-574,614-630,651-700,706-711,714,735-756,759,761-762,764,773,776,780-812,816-824,828-846,849,851-853,857,868,882,885,887-890,894
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "b4c0419f18c953bda7d68a9c501d402276bd45e2",
+  "prompts": {},
+  "sessions": {
+    "s_c550b3eeca1682": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "59065087-da80-4a1d-8669-02fc21dac3ea",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "banthaherder <25264303+banthaherder@users.noreply.github.com>"
+    }
+  }
+}
